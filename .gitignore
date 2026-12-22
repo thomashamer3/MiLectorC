@@ -1,0 +1,26 @@
+# Directorios de compilacion
+build/
+obj/
+bin/
+
+# Artefactos generados
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.exp
+
+# Base de datos y datos de usuario locales
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+data/
+logs/
+tmp/
+
+# Code::Blocks
+*.layout

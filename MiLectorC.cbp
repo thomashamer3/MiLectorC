@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="MiLectorC" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc-msys2-mingw64" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/MiLectorC" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc-msys2-mingw64" />
+				<Compiler>
+					<Add directory="include" />
+					<Add directory="." />
+					<Add directory="third_party/sqlite" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/MiLectorC" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc-msys2-mingw64" />
+				<Compiler>
+					<Add directory="include" />
+					<Add directory="." />
+					<Add directory="third_party/sqlite" />
+				</Compiler>
+			</Target>
+		</Build>
+		<Unit filename="include/milector/book.h" />
+		<Unit filename="include/milector/collection.h" />
+		<Unit filename="include/milector/database.h" />
+		<Unit filename="include/milector/docx.h" />
+		<Unit filename="include/milector/epub.h" />
+		<Unit filename="include/milector/error.h" />
+		<Unit filename="include/milector/format.h" />
+		<Unit filename="include/milector/hash.h" />
+		<Unit filename="include/milector/html.h" />
+		<Unit filename="include/milector/html_text.h" />
+		<Unit filename="include/milector/importer.h" />
+		<Unit filename="include/milector/inflate.h" />
+		<Unit filename="include/milector/library.h" />
+		<Unit filename="include/milector/markdown.h" />
+		<Unit filename="include/milector/odt.h" />
+		<Unit filename="include/milector/pager.h" />
+		<Unit filename="include/milector/paths.h" />
+		<Unit filename="include/milector/pdf.h" />
+		<Unit filename="include/milector/progress.h" />
+		<Unit filename="include/milector/reader.h" />
+		<Unit filename="include/milector/rtf.h" />
+		<Unit filename="include/milector/strbuf.h" />
+		<Unit filename="include/milector/terminal.h" />
+		<Unit filename="include/milector/text_layout.h" />
+		<Unit filename="include/milector/tui.h" />
+		<Unit filename="include/milector/unzip.h" />
+		<Unit filename="third_party/sqlite/sqlite3.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="third_party/sqlite/sqlite3.h" />
+		<Unit filename="src/app/main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/common/error.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/common/format.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/common/hash.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/common/paths.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/common/strbuf.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/core/book.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/core/library.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/core/progress.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/import/importer.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/platform/posix/paths_posix.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/platform/windows/paths_win.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/common/html_text.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/common/inflate.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/common/text_layout.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/common/text_source.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/common/unzip.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/epub/epub.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/docx/docx.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/html/html.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/markdown/markdown.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/odt/odt.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/pdf/pdf.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/rtf/rtf.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/readers/txt/txt_reader.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/storage/database.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/terminal/pager.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/terminal/terminal.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="src/tui/tui.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>

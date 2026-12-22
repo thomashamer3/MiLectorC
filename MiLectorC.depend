@@ -1,0 +1,469 @@
+# depslib dependency file v1.0
+1743445502 source:d:\anime\libros\lenguaje c\proyectos\milectorc\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1791937234 source:d:\anime\libros\lenguaje c\proyectos\milectorc\sqlite3.c
+	<vxWorks.h>
+	<pthread.h>
+	"mingw.h"
+	"_mingw.h"
+	<stdarg.h>
+	"sqlite_cfg.h"
+	<stdint.h>
+	<inttypes.h>
+	<intrin.h>
+	<cmnintrin.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<assert.h>
+	<stddef.h>
+	<ctype.h>
+	<TargetConditionals.h>
+	<time.h>
+	<sys/sysctl.h>
+	<malloc/malloc.h>
+	<libkern/OSAtomic.h>
+	<malloc.h>
+	<pthread.h>
+	"windows.h"
+	<sys/cygwin.h>
+	<sys/stat.h>
+	<unistd.h>
+	<errno.h>
+	<process.h>
+	<math.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<unistd.h>
+	<sys/time.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<fcntl.h>
+	<sys/ioctl.h>
+	<unistd.h>
+	<sys/time.h>
+	<errno.h>
+	<sys/mman.h>
+	<sys/file.h>
+	<sys/param.h>
+	<semaphore.h>
+	<limits.h>
+	<sys/mount.h>
+	<utime.h>
+	<sys/dcmd_blk.h>
+	<sys/statvfs.h>
+	<dlfcn.h>
+	<Windows.h>
+	<profileapi.h>
+	"tclsqlite.h"
+	"sqlite3rtree.h"
+	<ctype.h>
+	<unicode/utypes.h>
+	<unicode/uregex.h>
+	<unicode/ustring.h>
+	<unicode/ucol.h>
+	<unicode/ubrk.h>
+	<unicode/utf16.h>
+	<sys/uio.h>
+	<math.h>
+
+1791936825 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\common\error.c
+	"../../include/milector/error.h"
+
+1791936670 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\error.h
+
+1792005490 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\app\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"milector/error.h"
+	"milector/library.h"
+	"milector/pager.h"
+	"milector/terminal.h"
+	"milector/tui.h"
+
+1792005482 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\database.h
+	"sqlite3.h"
+	"book.h"
+	"collection.h"
+	"error.h"
+	"paths.h"
+
+1792003661 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\book.h
+	<stddef.h>
+
+1792002431 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\paths.h
+	<stddef.h>
+	"error.h"
+
+1792002445 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\common\paths.c
+	"milector/paths.h"
+	<string.h>
+
+1791938306 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\core\book.c
+	"milector/book.h"
+	<stdint.h>
+	<stdio.h>
+	<string.h>
+	<time.h>
+	"milector/hash.h"
+
+1792002435 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\platform\windows\paths_win.c
+	"milector/paths.h"
+	<direct.h>
+	<stdlib.h>
+	<string.h>
+	<windows.h>
+
+1792005486 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\storage\database.c
+	"milector/database.h"
+	<stdarg.h>
+	<stdio.h>
+	<string.h>
+
+1792004984 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\library.h
+	"milector/book.h"
+	"milector/database.h"
+	"milector/error.h"
+	"milector/importer.h"
+	"milector/paths.h"
+	"milector/progress.h"
+
+1791936670 d:\anime\libros\lenguaje c\proyectos\milectorc\sqlite3.h
+	<stdarg.h>
+
+1792004984 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\common\format.c
+	"milector/format.h"
+	<ctype.h>
+	<string.h>
+
+1792002421 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\format.h
+	<stddef.h>
+
+1791937234 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\common\hash.c
+	"milector/hash.h"
+	<stdio.h>
+	<string.h>
+
+1791937234 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\hash.h
+	<stddef.h>
+	"milector/error.h"
+
+1792004984 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\core\library.c
+	"milector/library.h"
+	<stdio.h>
+	<string.h>
+	<time.h>
+	"milector/importer.h"
+
+1792002077 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\importer.h
+	"milector/book.h"
+	"milector/database.h"
+	"milector/error.h"
+	"milector/paths.h"
+
+1792003707 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\import\importer.c
+	"milector/importer.h"
+	<ctype.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"milector/format.h"
+	"milector/hash.h"
+	"milector/reader.h"
+
+1792002440 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\platform\posix\paths_posix.c
+	"milector/paths.h"
+	<dirent.h>
+	<stdlib.h>
+	<string.h>
+	<sys/stat.h>
+	<sys/types.h>
+
+1792000426 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\progress.h
+	<stddef.h>
+	"milector/database.h"
+	"milector/error.h"
+
+1792000426 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\reader.h
+	<stddef.h>
+	<stdio.h>
+	"milector/book.h"
+	"milector/error.h"
+	"milector/paths.h"
+
+1792005875 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\terminal.h
+	"milector/error.h"
+
+1792000427 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\text_layout.h
+	<stddef.h>
+	"milector/error.h"
+	"milector/reader.h"
+
+1792000426 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\core\progress.c
+	"milector/progress.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1792000426 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\common\text_layout.c
+	"milector/text_layout.h"
+	<string.h>
+
+1792000427 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\common\text_source.c
+	"milector/reader.h"
+	<stdlib.h>
+	<string.h>
+
+1792000427 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\txt\txt_reader.c
+	"milector/reader.h"
+	<stdlib.h>
+	<string.h>
+	"milector/epub.h"
+	"milector/docx.h"
+	"milector/format.h"
+	"milector/html.h"
+	"milector/markdown.h"
+	"milector/odt.h"
+	"milector/pdf.h"
+	"milector/rtf.h"
+
+1792004012 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\terminal\terminal.c
+	"milector/terminal.h"
+	<stdio.h>
+	<conio.h>
+	<io.h>
+	<windows.h>
+	<sys/ioctl.h>
+	<termios.h>
+	<unistd.h>
+
+1792000426 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\collection.h
+	<stddef.h>
+
+1792000427 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\pager.h
+	"milector/book.h"
+	"milector/error.h"
+	"milector/library.h"
+
+1792000427 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\tui.h
+	"milector/error.h"
+	"milector/library.h"
+
+1792000426 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\common\strbuf.c
+	"milector/strbuf.h"
+	<stdlib.h>
+	<string.h>
+
+1792000427 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\strbuf.h
+	<stddef.h>
+	"milector/error.h"
+
+1792000427 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\common\inflate.c
+	"milector/inflate.h"
+	<string.h>
+
+1792000426 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\inflate.h
+	<stddef.h>
+	"milector/error.h"
+
+1792000427 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\common\unzip.c
+	"milector/unzip.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"milector/inflate.h"
+
+1792000427 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\unzip.h
+	<stddef.h>
+	"milector/error.h"
+
+1792000427 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\epub\epub.c
+	"milector/epub.h"
+	<ctype.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"milector/html_text.h"
+	"milector/strbuf.h"
+	"milector/unzip.h"
+
+1792000427 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\epub.h
+	"milector/error.h"
+	"milector/reader.h"
+
+1792002076 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\markdown\markdown.c
+	"milector/markdown.h"
+	<ctype.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"milector/strbuf.h"
+	"milector/text_layout.h"
+
+1792000427 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\markdown.h
+	<stddef.h>
+	"milector/error.h"
+	"milector/reader.h"
+
+1792000427 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\terminal\pager.c
+	"milector/pager.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"milector/progress.h"
+	"milector/reader.h"
+	"milector/terminal.h"
+	"milector/text_layout.h"
+
+1792005497 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\tui\tui.c
+	"milector/tui.h"
+	<ctype.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"milector/format.h"
+	"milector/pager.h"
+	"milector/terminal.h"
+
+1792000427 d:\anime\libros\lenguaje c\proyectos\milectorc\third_party\sqlite\sqlite3.h
+	<stdarg.h>
+
+1792000426 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\common\html_text.c
+	"milector/html_text.h"
+	<ctype.h>
+	<stdio.h>
+	<string.h>
+
+1792000426 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\html_text.h
+	<stddef.h>
+	"milector/error.h"
+	"milector/strbuf.h"
+
+1792000427 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\docx\docx.c
+	"milector/docx.h"
+	<stdlib.h>
+	"milector/html_text.h"
+	"milector/strbuf.h"
+	"milector/unzip.h"
+
+1792000426 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\docx.h
+	"milector/error.h"
+	"milector/reader.h"
+
+1792000427 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\html\html.c
+	"milector/html.h"
+	<stdio.h>
+	<stdlib.h>
+	"milector/html_text.h"
+	"milector/strbuf.h"
+
+1792000427 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\html.h
+	"milector/error.h"
+	"milector/reader.h"
+
+1792000427 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\odt\odt.c
+	"milector/odt.h"
+	<stdlib.h>
+	"milector/html_text.h"
+	"milector/strbuf.h"
+	"milector/unzip.h"
+
+1792000427 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\odt.h
+	"milector/error.h"
+	"milector/reader.h"
+
+1792000426 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\pdf\pdf.c
+	"milector/pdf.h"
+	<ctype.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"milector/inflate.h"
+	"milector/strbuf.h"
+
+1792000426 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\pdf.h
+	"milector/error.h"
+	"milector/reader.h"
+
+1792000427 source:d:\anime\libros\lenguaje c\proyectos\milectorc\src\readers\rtf\rtf.c
+	"milector/rtf.h"
+	<ctype.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"milector/strbuf.h"
+
+1792000427 d:\anime\libros\lenguaje c\proyectos\milectorc\include\milector\rtf.h
+	"milector/error.h"
+	"milector/reader.h"
+
+1792004984 source:d:\anime\libros\lenguaje c\proyectos\milectorc\third_party\sqlite\sqlite3.c
+	<vxWorks.h>
+	<pthread.h>
+	"mingw.h"
+	"_mingw.h"
+	<stdarg.h>
+	"sqlite_cfg.h"
+	<stdint.h>
+	<inttypes.h>
+	<intrin.h>
+	<cmnintrin.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<assert.h>
+	<stddef.h>
+	<ctype.h>
+	<TargetConditionals.h>
+	<time.h>
+	<sys/sysctl.h>
+	<malloc/malloc.h>
+	<libkern/OSAtomic.h>
+	<malloc.h>
+	<pthread.h>
+	"windows.h"
+	<sys/cygwin.h>
+	<sys/stat.h>
+	<unistd.h>
+	<errno.h>
+	<process.h>
+	<math.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<unistd.h>
+	<sys/time.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<fcntl.h>
+	<sys/ioctl.h>
+	<unistd.h>
+	<sys/time.h>
+	<errno.h>
+	<sys/mman.h>
+	<sys/file.h>
+	<sys/param.h>
+	<semaphore.h>
+	<limits.h>
+	<sys/mount.h>
+	<utime.h>
+	<sys/dcmd_blk.h>
+	<sys/statvfs.h>
+	<dlfcn.h>
+	<Windows.h>
+	<profileapi.h>
+	"tclsqlite.h"
+	"sqlite3rtree.h"
+	<ctype.h>
+	<unicode/utypes.h>
+	<unicode/uregex.h>
+	<unicode/ustring.h>
+	<unicode/ucol.h>
+	<unicode/ubrk.h>
+	<unicode/utf16.h>
+	<sys/uio.h>
+	<math.h>
+
